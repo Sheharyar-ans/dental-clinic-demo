@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE Dental Studio — Premium Dental Care</title>
+  <meta name="description" content="LUMIÈRE Dental Studio — a cinematic portfolio demonstration for a premium dental clinic. Where advanced dentistry meets exceptional care.">
+  <meta name="theme-color" content="#F4EFE6">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LUMIÈRE Dental Studio — Premium Dental Care">
+  <meta property="og:description" content="A cinematic portfolio demonstration for a premium dental clinic. Where advanced dentistry meets exceptional care.">
+  <meta property="og:image" content="assets/images/dental-clinic-poster.webp">
+
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js');
+  </script>
+
+  <!-- Local type -->
+  <link rel="preload" href="assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-variable.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Hero poster -->
+  <link rel="preload" href="assets/images/dental-clinic-poster-mobile.webp" as="image" media="(max-width: 820px)" fetchpriority="high">
+  <link rel="preload" href="assets/images/dental-clinic-poster.webp" as="image" media="(min-width: 821px)" fetchpriority="high">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       PRELOADER
+       ============================================================ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__mark">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="5.4" stroke="currentColor" stroke-width="1"/>
+          <g stroke="currentColor" stroke-width="1" stroke-linecap="round">
+            <path d="M20 2.5v5M20 32.5v5M2.5 20h5M32.5 20h5M8 8l3.6 3.6M28.4 28.4L32 32M32 8l-3.6 3.6M11.6 28.4L8 32"/>
+          </g>
+        </svg>
+      </span>
+      <span class="preloader__word">LUMIÈRE</span>
+      <span class="preloader__sub">Dental Studio</span>
+      <span class="preloader__bar"><span></span></span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+       ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="Lumière Dental Studio — back to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="5.4" stroke="currentColor" stroke-width="1.1"/>
+            <g stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+              <path d="M20 2.5v5M20 32.5v5M2.5 20h5M32.5 20h5M8 8l3.6 3.6M28.4 28.4L32 32M32 8l-3.6 3.6M11.6 28.4L8 32"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand__type">
+          <span class="brand__name">LUMIÈRE</span>
+          <span class="brand__sub">Dental Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#philosophy" data-section="philosophy">Our Story</a></li>
+          <li><a class="nav__link" href="#treatments" data-section="treatments">Treatments</a></li>
+          <li><a class="nav__link" href="#dentist" data-section="dentist">Our Dentist</a></li>
+          <li><a class="nav__link" href="#technology" data-section="technology">Technology</a></li>
+          <li><a class="nav__link" href="#appointment" data-section="appointment">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--nav" href="#appointment">
+        <span>Book an appointment</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__top">
+      <span class="mobile-menu__label">Menu</span>
+      <button class="mobile-menu__close" id="menu-close" type="button" aria-label="Close menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav" aria-label="Mobile primary">
+      <ul>
+        <li><a href="#philosophy"><span>01</span>Our Story</a></li>
+        <li><a href="#treatments"><span>02</span>Treatments</a></li>
+        <li><a href="#dentist"><span>03</span>Our Dentist</a></li>
+        <li><a href="#technology"><span>04</span>Technology</a></li>
+        <li><a href="#transformations"><span>05</span>Transformations</a></li>
+        <li><a href="#appointment"><span>06</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--primary" href="#appointment">Book an appointment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <p>Portfolio demonstration — not a real dental practice.</p>
+    </div>
+    <span class="mobile-menu__sun" aria-hidden="true">
+      <svg viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="5.4" stroke="currentColor" stroke-width="1"/>
+        <g stroke="currentColor" stroke-width="1" stroke-linecap="round">
+          <path d="M20 2.5v5M20 32.5v5M2.5 20h5M32.5 20h5M8 8l3.6 3.6M28.4 28.4L32 32M32 8l-3.6 3.6M11.6 28.4L8 32"/>
+        </g>
+      </svg>
+    </span>
+  </div>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO — SCROLL-CONTROLLED CINEMATIC
+         ============================================================ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__pin" id="hero-pin">
+        <div class="hero__media">
+          <picture class="hero__picture">
+            <source media="(max-width: 820px)" srcset="assets/images/dental-clinic-poster-mobile.webp">
+            <img class="hero__poster" id="hero-poster" src="assets/images/dental-clinic-poster.webp" alt="Sunlit stone and glass entrance of the Lumière Dental Studio, framed by greenery." width="1600" height="900" fetchpriority="high" decoding="async">
+          </picture>
+          <video class="hero__video" id="hero-video" muted playsinline preload="none" poster="assets/images/dental-clinic-poster.webp" aria-hidden="true" tabindex="-1"></video>
+          <div class="hero__veil" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light hero__eyebrow">
+            <span class="eyebrow__mark" aria-hidden="true"></span>
+            Premium dental care
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line-mask"><span>Your Smile</span></span>
+            <span class="line-mask"><span>Deserves <em>More.</em></span></span>
+          </h1>
+          <p class="hero__desc">Where advanced dentistry meets exceptional care.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="#appointment">
+              <span>Book an appointment</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost-light" href="#philosophy">
+              <span>Explore our clinic</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__interlude" aria-hidden="true">
+          <p class="eyebrow eyebrow--light">The Lumière approach</p>
+          <p class="hero__interlude-title">Calm is part<br>of the care.</p>
+        </div>
+
+        <div class="hero__side" aria-hidden="true">
+          <span class="hero__chapter-num">01</span>
+          <span class="hero__chapter-name">Arrival</span>
+          <span class="hero__rail"><span class="hero__rail-fill" id="hero-progress"></span></span>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Scroll to enter</span>
+          <span class="hero__scroll-line"><span></span></span>
+        </div>
+
+        <div class="hero__foot" aria-hidden="true">
+          <span>Dentistry, in a softer light.</span>
+          <span class="hero__foot-sep"></span>
+          <span>Portfolio study — 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MARQUEE
+         ============================================================ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Cosmetic Dentistry</span><i class="marquee__star"></i>
+          <span>Dental Implants</span><i class="marquee__star"></i>
+          <span>Teeth Whitening</span><i class="marquee__star"></i>
+          <span>Orthodontics</span><i class="marquee__star"></i>
+          <span>Preventive Care</span><i class="marquee__star"></i>
+          <span>Root Canal Treatment</span><i class="marquee__star"></i>
+        </div>
+        <div class="marquee__group">
+          <span>Cosmetic Dentistry</span><i class="marquee__star"></i>
+          <span>Dental Implants</span><i class="marquee__star"></i>
+          <span>Teeth Whitening</span><i class="marquee__star"></i>
+          <span>Orthodontics</span><i class="marquee__star"></i>
+          <span>Preventive Care</span><i class="marquee__star"></i>
+          <span>Root Canal Treatment</span><i class="marquee__star"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         A — OUR PHILOSOPHY
+         ============================================================ -->
+    <section class="section philosophy" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="label"><span class="label__num">01</span> Our philosophy</p>
+          <p class="section-head__aside">Comfort, considered.</p>
+        </div>
+
+        <div class="philosophy__intro">
+          <h2 class="display" id="philosophy-title">
+            <span class="line-mask"><span>A Different Kind</span></span>
+            <span class="line-mask"><span>of <em>Dental Experience.</em></span></span>
+          </h2>
+          <div class="philosophy__lead" data-reveal>
+            <p>We believe a visit to the dentist should feel less like an appointment and more like a pause.</p>
+            <p class="small-note">A design-led concept for a calmer kind of care.</p>
+          </div>
+        </div>
+
+        <div class="philosophy__grid">
+          <div class="philosophy__text">
+            <p class="philosophy__copy" data-reveal>LUMIÈRE is conceived as a light-filled studio where precision and hospitality share the same room. Every detail — the warmth of the materials, the pace of your consultation, the space between appointments — is considered.</p>
+            <p class="philosophy__copy" data-reveal>Care is personal, never rushed. Treatment is explained, never assumed. And the experience is designed to leave you feeling more at ease than when you arrived.</p>
+
+            <div class="pillars">
+              <article class="pillar" data-reveal>
+                <span class="pillar__num">i</span>
+                <div>
+                  <h3>Comfort, considered</h3>
+                  <p>Quiet spaces, gentle pacing, and a team that listens before it treats.</p>
+                </div>
+              </article>
+              <article class="pillar" data-reveal>
+                <span class="pillar__num">ii</span>
+                <div>
+                  <h3>Precision, quietly</h3>
+                  <p>Modern diagnostics and meticulous technique, delivered without theatre.</p>
+                </div>
+              </article>
+              <article class="pillar" data-reveal>
+                <span class="pillar__num">iii</span>
+                <div>
+                  <h3>Care, personal</h3>
+                  <p>Treatment shaped around your goals, your comfort, and your life.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="philosophy__media">
+            <figure class="media media--main" data-parallax>
+              <img src="assets/images/philosophy-reception.webp" alt="The Lumière reception: a sculptural marble desk, soft lounge seating, and warm timber walls." width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>Reception — demonstration visual</figcaption>
+            </figure>
+            <figure class="media media--inset" data-parallax data-speed="0.7">
+              <img src="assets/images/philosophy-lounge.webp" alt="A quiet lounge with curved plaster walls, a sculptural armchair, and a slender olive tree." width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <span class="philosophy__seal" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="60" r="58" stroke="currentColor" stroke-width="0.8"/>
+                <circle cx="60" cy="60" r="44" stroke="currentColor" stroke-width="0.8" stroke-dasharray="1 5"/>
+                <g stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                  <circle cx="60" cy="60" r="7"/>
+                  <path d="M60 38v9M60 73v9M38 60h9M73 60h9M44 44l6 6M70 70l6 6M76 44l-6 6M50 70l-6 6"/>
+                </g>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="philosophy__quote" data-reveal>
+          <span class="philosophy__quote-mark" aria-hidden="true">“</span>
+          <p>Light, space, and stillness — <em>designed to lower the pulse.</em></p>
+          <span class="philosophy__quote-cite">The studio concept</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         B — INTERACTIVE TREATMENTS + 3D TOOTH
+         ============================================================ -->
+    <section class="section services" id="treatments" aria-labelledby="services-title">
+      <div class="services__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--light" data-reveal>
+          <p class="label label--light"><span class="label__num">02</span> Treatments</p>
+          <p class="section-head__aside">Six disciplines. One considered approach.</p>
+        </div>
+
+        <div class="services__intro">
+          <h2 class="display display--light" id="services-title">
+            <span class="line-mask"><span>Care Designed</span></span>
+            <span class="line-mask"><span>Around Your <em>Smile.</em></span></span>
+          </h2>
+          <p class="services__intro-copy" data-reveal>Select a treatment to explore the approach. Move over the 3D study to inspect it in light, or choose a discipline.</p>
+        </div>
+
+        <div class="services__grid">
+          <div class="tooth-wrap">
+            <div class="tooth-stage" id="tooth-stage">
+              <span class="tooth-stage__orbit tooth-stage__orbit--one" aria-hidden="true"></span>
+              <span class="tooth-stage__orbit tooth-stage__orbit--two" aria-hidden="true"></span>
+              <div class="tooth-stage__figure" id="tooth-figure">
+                <img
+                  class="tooth-stage__img"
+                  src="assets/images/tooth-3d.webp"
+                  alt="Sculptural 3D studio render of an ivory molar tooth"
+                  width="896"
+                  height="1200"
+                  decoding="async"
+                >
+                <span class="tooth-stage__sheen" aria-hidden="true"></span>
+              </div>
+              <div class="tooth-stage__caption">
+                <span class="drag-dot" aria-hidden="true"></span>
+                <span class="tooth-caption-text">Interactive 3D study</span>
+              </div>
+              <span class="tooth-stage__note">3D studio render — not clinical imagery</span>
+            </div>
+          </div>
+
+          <div class="services__panel">
+            <div class="service-accordion">
+              <div class="service-item is-open">
+                <button class="service-tab is-active" id="tab-cosmetic" type="button" aria-expanded="true" aria-controls="service-panel-cosmetic" data-service="cosmetic">
+                  <span class="service-tab__num">01</span>
+                  <span class="service-tab__name">Cosmetic Dentistry</span>
+                  <svg class="service-tab__arrow icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div class="service-panel" id="service-panel-cosmetic" role="region" aria-labelledby="tab-cosmetic">
+                  <div class="service-panel__inner">
+                    <p class="service-detail__index">Treatment 01 / 06</p>
+                    <p class="service-detail__copy">Refined, natural-looking enhancements that respect the architecture of your face. Veneers, bonding, and smile design — considered as a whole, never in isolation.</p>
+                    <ul class="service-detail__meta">
+                      <li>Consultation</li>
+                      <li>Digital smile preview</li>
+                      <li>Finishing &amp; review</li>
+                    </ul>
+                    <a class="text-link text-link--light" href="#appointment">Discuss this treatment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <button class="service-tab" id="tab-implants" type="button" aria-expanded="false" aria-controls="service-panel-implants" data-service="implants">
+                  <span class="service-tab__num">02</span>
+                  <span class="service-tab__name">Dental Implants</span>
+                  <svg class="service-tab__arrow icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div class="service-panel" id="service-panel-implants" role="region" aria-labelledby="tab-implants" inert>
+                  <div class="service-panel__inner">
+                    <p class="service-detail__index">Treatment 02 / 06</p>
+                    <p class="service-detail__copy">A considered replacement for missing teeth, planned around bone, bite, and long-term function. Every plan begins with diagnostics and an honest conversation.</p>
+                    <ul class="service-detail__meta">
+                      <li>Diagnostics</li>
+                      <li>Surgical planning</li>
+                      <li>Restoration</li>
+                    </ul>
+                    <a class="text-link text-link--light" href="#appointment">Discuss this treatment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <button class="service-tab" id="tab-whitening" type="button" aria-expanded="false" aria-controls="service-panel-whitening" data-service="whitening">
+                  <span class="service-tab__num">03</span>
+                  <span class="service-tab__name">Teeth Whitening</span>
+                  <svg class="service-tab__arrow icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div class="service-panel" id="service-panel-whitening" role="region" aria-labelledby="tab-whitening" inert>
+                  <div class="service-panel__inner">
+                    <p class="service-detail__index">Treatment 03 / 06</p>
+                    <p class="service-detail__copy">A controlled, supervised brightening treatment tailored to your enamel and sensitivity. Subtle by design — never one-shade-fits-all.</p>
+                    <ul class="service-detail__meta">
+                      <li>Assessment</li>
+                      <li>In-studio treatment</li>
+                      <li>Aftercare</li>
+                    </ul>
+                    <a class="text-link text-link--light" href="#appointment">Discuss this treatment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <button class="service-tab" id="tab-orthodontics" type="button" aria-expanded="false" aria-controls="service-panel-orthodontics" data-service="orthodontics">
+                  <span class="service-tab__num">04</span>
+                  <span class="service-tab__name">Orthodontics</span>
+                  <svg class="service-tab__arrow icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div class="service-panel" id="service-panel-orthodontics" role="region" aria-labelledby="tab-orthodontics" inert>
+                  <div class="service-panel__inner">
+                    <p class="service-detail__index">Treatment 04 / 06</p>
+                    <p class="service-detail__copy">Discreet alignment for adults and teens, guided by digital planning. Options range from clear aligners to modern fixed appliances.</p>
+                    <ul class="service-detail__meta">
+                      <li>Digital scan</li>
+                      <li>Aligner therapy</li>
+                      <li>Retention</li>
+                    </ul>
+                    <a class="text-link text-link--light" href="#appointment">Discuss this treatment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <button class="service-tab" id="tab-preventive" type="button" aria-expanded="false" aria-controls="service-panel-preventive" data-service="preventive">
+                  <span class="service-tab__num">05</span>
+                  <span class="service-tab__name">Preventive Dentistry</span>
+                  <svg class="service-tab__arrow icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div class="service-panel" id="service-panel-preventive" role="region" aria-labelledby="tab-preventive" inert>
+                  <div class="service-panel__inner">
+                    <p class="service-detail__index">Treatment 05 / 06</p>
+                    <p class="service-detail__copy">The quiet work of keeping a smile healthy: examinations, hygiene, and early detection, on a rhythm that suits your life.</p>
+                    <ul class="service-detail__meta">
+                      <li>Examination</li>
+                      <li>Hygiene</li>
+                      <li>Monitoring</li>
+                    </ul>
+                    <a class="text-link text-link--light" href="#appointment">Discuss this treatment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <button class="service-tab" id="tab-root-canal" type="button" aria-expanded="false" aria-controls="service-panel-root-canal" data-service="root-canal">
+                  <span class="service-tab__num">06</span>
+                  <span class="service-tab__name">Root Canal Treatment</span>
+                  <svg class="service-tab__arrow icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <div class="service-panel" id="service-panel-root-canal" role="region" aria-labelledby="tab-root-canal" inert>
+                  <div class="service-panel__inner">
+                    <p class="service-detail__index">Treatment 06 / 06</p>
+                    <p class="service-detail__copy">Precise, comfort-led endodontics to preserve a natural tooth and calm the urgency around it. Planned with imaging and explained clearly.</p>
+                    <ul class="service-detail__meta">
+                      <li>Diagnosis</li>
+                      <li>Imaging</li>
+                      <li>Restoration</li>
+                    </ul>
+                    <a class="text-link text-link--light" href="#appointment">Discuss this treatment <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="services__note">General information only — not dental advice. Suitability is always determined by a qualified clinician.</p>
+            <noscript><p class="services__note">Enable JavaScript to expand treatment details.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         C — MEET YOUR DENTIST
+         ============================================================ -->
+    <section class="section dentist" id="dentist" aria-labelledby="dentist-title">
+      <span class="dentist__sun" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="5.4" stroke="currentColor" stroke-width="0.8"/>
+          <g stroke="currentColor" stroke-width="0.8" stroke-linecap="round">
+            <path d="M20 2.5v5M20 32.5v5M2.5 20h5M32.5 20h5M8 8l3.6 3.6M28.4 28.4L32 32M32 8l-3.6 3.6M11.6 28.4L8 32"/>
+          </g>
+        </svg>
+      </span>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="label"><span class="label__num">03</span> Our dentist</p>
+          <p class="section-head__aside">A portrait in care.</p>
+        </div>
+
+        <div class="dentist__grid">
+          <figure class="dentist__portrait" data-reveal>
+            <div class="dentist__frame">
+              <div class="dentist__arch">
+                <img src="assets/images/dentist-portrait.webp" alt="Placeholder stock portrait of a clinician in a cream suit, seated against a pale studio background." width="1600" height="2000" loading="lazy" decoding="async">
+              </div>
+              <span class="dentist__badge">Stock portrait — placeholder</span>
+            </div>
+            <figcaption>Portrait to be supplied by the clinic. No real clinician is represented.</figcaption>
+          </figure>
+
+          <div class="dentist__content">
+            <h2 class="display" id="dentist-title">
+              <span class="line-mask"><span>Meet Your</span></span>
+              <span class="line-mask"><span><em>Dentist.</em></span></span>
+            </h2>
+
+            <div class="dentist__name" data-reveal>
+              <h3>Dr. [Name Surname]</h3>
+              <p>Founder &amp; Principal Dentist — placeholder</p>
+            </div>
+
+            <p class="dentist__bio" data-reveal>This space is reserved for the clinician's biography — their path into dentistry, the philosophy behind the practice, and the details that make a first visit feel personal. For this demonstration, the portrait and biography are placeholders.</p>
+
+            <dl class="credentials" data-reveal>
+              <div>
+                <dt>Qualifications</dt>
+                <dd>DDS, [University] — placeholder</dd>
+              </div>
+              <div>
+                <dt>Experience</dt>
+                <dd>[XX] years in practice — placeholder</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Cosmetic &amp; restorative dentistry</dd>
+              </div>
+            </dl>
+
+            <div class="expertise" data-reveal>
+              <p class="eyebrow">Areas of expertise <span class="eyebrow__aside">(placeholder)</span></p>
+              <ul class="chips">
+                <li>Cosmetic dentistry</li>
+                <li>Implant planning</li>
+                <li>Digital dentistry</li>
+                <li>Preventive care</li>
+              </ul>
+            </div>
+
+            <blockquote class="dentist__quote" data-reveal>
+              <p>“The best dentistry is a conversation before it is a procedure.”</p>
+              <cite>Sample philosophy statement</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         D — ADVANCED TECHNOLOGY
+         ============================================================ -->
+    <section class="section technology" id="technology" aria-labelledby="technology-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="label"><span class="label__num">04</span> Technology</p>
+          <p class="section-head__aside">Quietly advanced.</p>
+        </div>
+
+        <div class="technology__layout">
+          <div class="technology__intro">
+            <h2 class="display" id="technology-title">
+              <span class="line-mask"><span>Precision,</span></span>
+              <span class="line-mask"><span>Made <em>Invisible.</em></span></span>
+            </h2>
+            <p class="technology__copy" data-reveal>Advanced tools should feel effortless. Our digital workflow is designed to make diagnosis clearer, treatment calmer, and the plan easier to understand.</p>
+            <ul class="tech-list" data-reveal>
+              <li><span>01</span> Digital scanning</li>
+              <li><span>02</span> Low-dose imaging</li>
+              <li><span>03</span> 3D treatment planning</li>
+            </ul>
+            <p class="small-note" data-reveal>Technology descriptions are illustrative. Equipment and services would be confirmed by the clinic.</p>
+          </div>
+
+          <div class="tech-cards">
+            <article class="tech-card tech-card--a" data-tilt data-reveal>
+              <figure>
+                <img src="assets/images/technology-scan.webp" alt="A modern digital dental scanning unit in a bright clinic room." width="1320" height="980" loading="lazy" decoding="async">
+              </figure>
+              <div class="tech-card__body">
+                <span class="tech-card__num">01</span>
+                <h3>Digital scanning</h3>
+                <p>A fast, comfortable digital map of your smile — no messy impressions, no guesswork.</p>
+              </div>
+            </article>
+
+            <article class="tech-card tech-card--b" data-tilt data-reveal>
+              <figure>
+                <img src="assets/images/technology-imaging.webp" alt="A chairside monitor displaying a detailed digital dental X-ray." width="1200" height="1500" loading="lazy" decoding="async">
+              </figure>
+              <div class="tech-card__body">
+                <span class="tech-card__num">02</span>
+                <h3>Digital imaging</h3>
+                <p>Chairside visuals that help you see the plan, not just hear it.</p>
+              </div>
+            </article>
+
+            <article class="tech-card tech-card--c" data-tilt data-reveal>
+              <figure>
+                <img src="assets/images/technology-diagnostics.webp" alt="A clinician reviewing a panoramic dental scan on a computer screen." width="1200" height="1500" loading="lazy" decoding="async">
+              </figure>
+              <div class="tech-card__body">
+                <span class="tech-card__num">03</span>
+                <h3>Modern diagnostics</h3>
+                <p>Considered analysis and low-dose imaging for a clearer view beneath the surface.</p>
+              </div>
+            </article>
+
+            <article class="tech-card tech-card--d" data-tilt data-reveal>
+              <figure>
+                <img src="assets/images/technology-treatment.webp" alt="A calm, warm-toned treatment room with timber cabinetry and a dental chair." width="1280" height="720" loading="lazy" decoding="async">
+              </figure>
+              <div class="tech-card__body">
+                <span class="tech-card__num">04</span>
+                <h3>Considered environments</h3>
+                <p>Light, acoustics, and materials chosen to keep the nervous system quiet.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         E — SMILE TRANSFORMATIONS
+         ============================================================ -->
+    <section class="section transformations" id="transformations" aria-labelledby="transformations-title">
+      <div class="container">
+        <div class="transformations__head">
+          <div>
+            <div class="section-head" data-reveal>
+              <p class="label"><span class="label__num">05</span> Smile transformations</p>
+              <p class="section-head__aside">A study in subtle change.</p>
+            </div>
+            <h2 class="display" id="transformations-title">
+              <span class="line-mask"><span>A Study in</span></span>
+              <span class="line-mask"><span><em>Subtle Change.</em></span></span>
+            </h2>
+          </div>
+          <div class="transformations__aside" data-reveal>
+            <p>Drag the handle to compare a simulated whitening preview. This is an illustrative edit of a single stock photograph — not a patient result.</p>
+            <span class="badge badge--outline">Illustrative simulation</span>
+          </div>
+        </div>
+
+        <figure class="compare" id="compare" style="--pos: 52%;">
+          <div class="compare__frame">
+            <img class="compare__img" src="assets/images/smile-demo-after.webp" alt="Demonstration close-up of a smile after a simulated whitening edit." width="1600" height="1000" loading="lazy" decoding="async">
+            <div class="compare__before">
+              <img class="compare__img" src="assets/images/smile-demo-before.webp" alt="The same demonstration smile with a warmer, duller simulated before edit." width="1600" height="1000" loading="lazy" decoding="async">
+            </div>
+            <input class="compare__range" id="compare-range" type="range" min="0" max="100" value="52" step="0.1" aria-label="Compare the simulated before and after images" aria-describedby="compare-note">
+            <div class="compare__handle" aria-hidden="true">
+              <span class="compare__handle-line"></span>
+              <span class="compare__handle-knob">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg>
+              </span>
+            </div>
+            <span class="compare__label compare__label--before">Before</span>
+            <span class="compare__label compare__label--after">After</span>
+            <span class="compare__badge">Simulation</span>
+          </div>
+          <figcaption id="compare-note">Same photograph, edited to demonstrate the interaction. No treatment outcome, patient, or clinical result is represented.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         F — PATIENT EXPERIENCES
+         ============================================================ -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="label"><span class="label__num">06</span> Patient experiences</p>
+          <p class="section-head__aside">Sample content.</p>
+        </div>
+
+        <div class="testimonials__layout">
+          <div class="testimonials__stage">
+            <span class="testimonials__mark" aria-hidden="true">“</span>
+            <h2 class="sr-only" id="testimonials-title">Patient experiences</h2>
+
+            <div class="testimonial-track" id="testimonial-track">
+              <article class="testimonial is-active" data-index="0">
+                <blockquote>“The calmest dental appointment I've ever had. Nothing felt rushed, and every step was explained.”</blockquote>
+                <footer>
+                  <span class="testimonial__name">A. M.</span>
+                  <span class="testimonial__tag">Sample testimonial — not a verified review</span>
+                </footer>
+              </article>
+              <article class="testimonial" data-index="1" hidden>
+                <blockquote>“I came in with a list of worries and left with a plan I actually understood. That alone was worth the visit.”</blockquote>
+                <footer>
+                  <span class="testimonial__name">J. R.</span>
+                  <span class="testimonial__tag">Sample testimonial — not a verified review</span>
+                </footer>
+              </article>
+              <article class="testimonial" data-index="2" hidden>
+                <blockquote>“Beautiful space, gentle team, and a result that still looks like me. Exactly what I hoped for.”</blockquote>
+                <footer>
+                  <span class="testimonial__name">S. K.</span>
+                  <span class="testimonial__tag">Sample testimonial — not a verified review</span>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <div class="testimonials__meta">
+            <p class="small-note">Sample testimonials written for this demonstration. Names are abbreviated; no review is real or verified.</p>
+            <div class="testimonial-nav">
+              <button class="circle-btn" type="button" id="testimonial-prev" aria-label="Previous sample testimonial">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
+              </button>
+              <span class="testimonial-count" aria-hidden="true"><span id="testimonial-current">01</span><span class="testimonial-count__sep">/</span>03</span>
+              <button class="circle-btn" type="button" id="testimonial-next" aria-label="Next sample testimonial">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="testimonial-dots" role="group" aria-label="Choose a sample testimonial">
+              <button class="testimonial-dot is-active" type="button" data-slide="0" aria-label="Show sample testimonial 1" aria-current="true"></button>
+              <button class="testimonial-dot" type="button" data-slide="1" aria-label="Show sample testimonial 2"></button>
+              <button class="testimonial-dot" type="button" data-slide="2" aria-label="Show sample testimonial 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         G — APPOINTMENT EXPERIENCE
+         ============================================================ -->
+    <section class="section appointment" id="appointment" aria-labelledby="appointment-title">
+      <div class="appointment__bg" aria-hidden="true">
+        <img src="assets/images/appointment-interior.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      </div>
+      <div class="appointment__veil" aria-hidden="true"></div>
+
+      <div class="container appointment__inner">
+        <div class="appointment__intro">
+          <p class="label label--light" data-reveal><span class="label__num">07</span> Appointments</p>
+          <h2 class="display display--light" id="appointment-title">
+            <span class="line-mask"><span>Begin With</span></span>
+            <span class="line-mask"><span>a <em>Conversation.</em></span></span>
+          </h2>
+          <p class="appointment__copy" data-reveal>Tell us a little about what you're looking for. This demonstration form is a visual exercise only — no information is sent, stored, or shared.</p>
+
+          <dl class="contact-list" data-reveal>
+            <div>
+              <dt>Studio</dt>
+              <dd>Studio 01 — [Address line]<br>[City, Country]</dd>
+            </div>
+            <div>
+              <dt>Contact</dt>
+              <dd>hello@example.com<br>+00 (0) 000 000</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Monday–Friday — [hours]<br>By appointment only</dd>
+            </div>
+          </dl>
+
+          <p class="appointment__note" data-reveal>All contact details are placeholders for this portfolio demonstration.</p>
+        </div>
+
+        <div class="appointment__card" id="appointment-card">
+          <div class="demo-notice">
+            <span class="demo-notice__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.2"/><path d="M12 10v6M12 7.2v.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </span>
+            <p><strong>Demonstration form.</strong> No information is transmitted, collected, or stored.</p>
+          </div>
+
+          <form class="appointment-form" id="appointment-form" aria-describedby="form-demo-note">
+            <div class="field-row">
+              <div class="field">
+                <label for="patient-name">Patient name</label>
+                <input id="patient-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+              </div>
+              <div class="field">
+                <label for="patient-email">Email</label>
+                <input id="patient-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="patient-phone">Phone</label>
+                <input id="patient-phone" name="phone" type="tel" autocomplete="tel" placeholder="+00 000 000 000" required>
+              </div>
+              <div class="field">
+                <label for="patient-treatment">Preferred treatment</label>
+                <div class="select-wrap">
+                  <select id="patient-treatment" name="treatment" required>
+                    <option value="" selected disabled>Select a treatment</option>
+                    <option>Cosmetic Dentistry</option>
+                    <option>Dental Implants</option>
+                    <option>Teeth Whitening</option>
+                    <option>Orthodontics</option>
+                    <option>Preventive Dentistry</option>
+                    <option>Root Canal Treatment</option>
+                    <option>Not sure yet</option>
+                  </select>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="patient-date">Preferred date</label>
+                <input id="patient-date" name="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="patient-time">Preferred time <span class="optional">(optional)</span></label>
+                <input id="patient-time" name="time" type="time">
+              </div>
+            </div>
+
+            <div class="field field--full">
+              <label for="patient-message">Message <span class="optional">(optional)</span></label>
+              <textarea id="patient-message" name="message" rows="3" placeholder="Anything you'd like us to know"></textarea>
+            </div>
+
+            <button class="btn btn--primary btn--full" type="button" id="demo-submit">
+              <span>Preview appointment request</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note" id="form-demo-note">A frontend-only demonstration. Nothing is submitted or stored. Please do not enter real patient information.</p>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" aria-live="polite" aria-hidden="true">
+            <span class="form-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1"/><path d="M15 24.5l6 6L33 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <p class="eyebrow">Preview complete</p>
+            <h3>Your request was <em>not sent.</em></h3>
+            <p>This is a frontend demonstration. No details were transmitted, collected, or stored anywhere.</p>
+            <button class="text-link" type="button" id="form-reset">Return to the form <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       H — FOOTER
+       ============================================================ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#top" aria-label="Lumière Dental Studio — back to top">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="5.4" stroke="currentColor" stroke-width="1.1"/>
+                <g stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+                  <path d="M20 2.5v5M20 32.5v5M2.5 20h5M32.5 20h5M8 8l3.6 3.6M28.4 28.4L32 32M32 8l-3.6 3.6M11.6 28.4L8 32"/>
+                </g>
+              </svg>
+            </span>
+            <span class="brand__type">
+              <span class="brand__name">LUMIÈRE</span>
+              <span class="brand__sub">Dental Studio</span>
+            </span>
+          </a>
+          <p>Dentistry, in a softer light.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer">
+          <p class="footer__heading">Explore</p>
+          <ul>
+            <li><a href="#philosophy">Our Story</a></li>
+            <li><a href="#treatments">Treatments</a></li>
+            <li><a href="#dentist">Our Dentist</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#transformations">Transformations</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <p class="footer__heading">Visit</p>
+          <address>
+            Studio 01 — [Address line]<br>
+            [City, Country]<br>
+            <span class="footer__placeholder">hello@example.com</span><br>
+            <span class="footer__placeholder">+00 (0) 000 000</span>
+          </address>
+          <p class="footer__hours">Mon–Fri — [hours] · By appointment</p>
+        </div>
+
+        <div class="footer__social">
+          <p class="footer__heading">Follow</p>
+          <ul>
+            <li><a href="#" data-demo-link="Instagram" aria-label="Instagram (placeholder link)">Instagram <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a href="#" data-demo-link="Pinterest" aria-label="Pinterest (placeholder link)">Pinterest <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a href="#" data-demo-link="LinkedIn" aria-label="LinkedIn (placeholder link)">LinkedIn <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+          </ul>
+          <p class="footer__placeholder-note">Social links are placeholders.</p>
+        </div>
+      </div>
+
+      <div class="footer__wordmark" aria-hidden="true">LUMIÈRE</div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> LUMIÈRE Dental Studio. Fictional portfolio demonstration.</p>
+        <p class="footer__disclaimer">Not a real dental practice. No booking, diagnosis, or patient data handling. Stock photography and illustrative copy are used throughout.</p>
+        <a class="footer__top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <style>
+      .preloader { display: none !important; }
+      .js .line-mask > span, .js [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/hero-video.js"></script>
+  <script defer src="assets/js/animations.js"></script>
+  <script defer src="assets/js/interactions.js"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/3d-scenes.js"></script>
+</body>
+</html>
